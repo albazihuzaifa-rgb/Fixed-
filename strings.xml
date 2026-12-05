@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Prayer Clock</string>
+    <string name="widget_description">Prayer times and current time</string>
+</resources>
